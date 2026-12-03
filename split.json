@@ -1,0 +1,350 @@
+{
+  "from": {
+    "file": "/tmp/sw-site-XEu9xJ/page/index.html",
+    "bytes": 15370064,
+    "sha256": "b24810f3f7705315cbcf681f625532609fa8871600fd964cd3fe0617ae2a6d1a"
+  },
+  "page": {
+    "path": "index.html",
+    "bytes": 1556879,
+    "sha256": "28aaf3f52a54cd9372d96da0f137b77f4726a3cd3c8ac4f8567a46b5136fcd7d"
+  },
+  "library": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/assets/library",
+  "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/bench/mmVib/kit/kb/kb.json",
+  "files": [
+    {
+      "path": "library/S3D-ti_xwr1843boost.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "S3D-ti_xwr1843boost",
+      "glb": {
+        "bytes": 11456,
+        "sha256": "bd662fdb0ea9b71979c6056404d8b9a75ccea0047b3431b678266e2a8f71aa28"
+      },
+      "library": "model.glb",
+      "bytes": 15276,
+      "sha256": "b97a4a27242a7efe5b3bcbf679a257adac74a7396260336226ec02724ce4fbff"
+    },
+    {
+      "path": "library/SR-engineAssembly_electric_engine_a01.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "SR-engineAssembly_electric_engine_a01",
+      "glb": {
+        "bytes": 350336,
+        "sha256": "a644f51d7dd2ac22e42c88fcafdb9f7eb4af2e141b016deffcbdc7b5afe02198"
+      },
+      "library": "lod1.glb",
+      "bytes": 467116,
+      "sha256": "761b2528f111e96fb26cf71053ab42b1b03bf65b51ccb6685b1a30a4b4185d3b"
+    },
+    {
+      "path": "library/S3D-bk_4810.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "S3D-bk_4810",
+      "glb": {
+        "bytes": 11036,
+        "sha256": "e9ee09d4a85d9c654ab601d458f2723026baa0c54e0737337a32c2cffba6fd19"
+      },
+      "library": "model.glb",
+      "bytes": 14716,
+      "sha256": "5eea7102b8141bdeef34e56c551cb7ca8652bdd914b2b1449734a44609cfbdbb"
+    },
+    {
+      "path": "library/X78.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "X78",
+      "glb": {
+        "bytes": 129900,
+        "sha256": "3365f161fdd94571b736320adf267ff46110423f47b956fb8883503e1f050f39"
+      },
+      "library": "model.glb",
+      "bytes": 173200,
+      "sha256": "8d484c77c17c8c9f11553592b56f630193e6845fa38148b8e963795c0237a539"
+    },
+    {
+      "path": "library/PH-SchoolChair_01.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "PH-SchoolChair_01",
+      "glb": {
+        "bytes": 215412,
+        "sha256": "ff116f72720ed270f58b1da7b94d87a83af711759535076b1534af570489df47"
+      },
+      "library": "model.glb",
+      "bytes": 287216,
+      "sha256": "274b4d484f8ab5fd8e200283b64abb35c67f91d10ef9b41a5c15c67f222ca16b"
+    },
+    {
+      "path": "library/PH-side_table_tall_01.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "PH-side_table_tall_01",
+      "glb": {
+        "bytes": 188388,
+        "sha256": "fbf8ddbfc166b1b6da769f452b69a0296d675fcd180867e897ffc9393c6fb9ef"
+      },
+      "library": "model.glb",
+      "bytes": 251184,
+      "sha256": "7cccaac748787737b3e684430afc6029e9b195d9db790be63ca26ce613a40c48"
+    },
+    {
+      "path": "library/OBJ-studio_monitors.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "OBJ-studio_monitors",
+      "glb": {
+        "bytes": 146776,
+        "sha256": "32b2cc08d859ac30631065e7b1caf58bb3528418d05b06a7d878ceae3025e0cd"
+      },
+      "library": "model.glb",
+      "bytes": 195704,
+      "sha256": "ef1dfe8717a46e3c992fa07420194b1250f2a97931f65ea9b0faf6e736aa252c"
+    },
+    {
+      "path": "library/P02.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "P02",
+      "glb": {
+        "bytes": 234388,
+        "sha256": "6f459dea1a2711c218d1271a593c03a1c3272ef3a7e07e6d6d4e70ce0cdae002"
+      },
+      "library": "lod1.glb",
+      "bytes": 312520,
+      "sha256": "e099046c96e8031bd39bbab9700d38102b287e496442ca9dd6e9fd1be384a670"
+    },
+    {
+      "path": "library/S3D-mpu6050_gy521.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "S3D-mpu6050_gy521",
+      "glb": {
+        "bytes": 11184,
+        "sha256": "f750f755b86ea1b5397ddb690087c1457a04dc889b9062611da523150582a186"
+      },
+      "library": "model.glb",
+      "bytes": 14912,
+      "sha256": "6c1fc86244584ecad13bfa2b4f7050f9a91f06ced308ecb7e89ec6a751cf66bd"
+    },
+    {
+      "path": "library/HUM-adult.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "HUM-adult",
+      "glb": {
+        "bytes": 266668,
+        "sha256": "7bc4ef4503e643339a52b7b3b10d30ef1c06fa218571dc4773c271c6fb9b8e21"
+      },
+      "library": "model.glb",
+      "bytes": 355560,
+      "sha256": "96b96f0d3046751a1c250e0255b735474be17d1ff02926f08497a19c3061647f"
+    },
+    {
+      "path": "library/X85.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "X85",
+      "glb": {
+        "bytes": 43288,
+        "sha256": "fd728ae5264354be6d71fc621b704281e4c2fe8955b8190527113125baa27e7c"
+      },
+      "library": "model.glb",
+      "bytes": 57720,
+      "sha256": "40539773b0b1c7ecc826d8e3e4d1586d3b9d986c23bf5d4fa23b9425fb712347"
+    },
+    {
+      "path": "media/fig-1.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-1",
+      "bytes": 216046,
+      "sha256": "90166abc807c8e09d99f5fe5700077d0ab24410d6fcf9a314c3cf6e7a903ef3e"
+    },
+    {
+      "path": "media/fig-2.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-2",
+      "bytes": 54043,
+      "sha256": "d691cc59b74a3c7512791ab33b292729ec8bdcc5de646fbfa9f961006c52e47f"
+    },
+    {
+      "path": "media/fig-3.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-3",
+      "bytes": 77897,
+      "sha256": "862a0279fffda9fe8db96392705dd49e4afda1d5ba45f5776105a9d07064ca65"
+    },
+    {
+      "path": "media/fig-4.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-4",
+      "bytes": 82974,
+      "sha256": "3068dcf83030f1cb8eea4837c4d37f9a03ed1830c685d9883287cb54f6ab3e1c"
+    },
+    {
+      "path": "media/fig-5.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-5",
+      "bytes": 73413,
+      "sha256": "567e613e316455ea49ba7637f221213780d170ec5b8d9043f044398beaf4e86a"
+    },
+    {
+      "path": "media/fig-6.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-6",
+      "bytes": 62974,
+      "sha256": "3b022cd7cf67c28cbdb2824ef72d05d578685c93641ea9df442c5c1ff1f20fa3"
+    },
+    {
+      "path": "media/fig-7.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-7",
+      "bytes": 37144,
+      "sha256": "d7e03c1f8a5cfba0d64fae55e81213cd5f0e225f94cfe87af7ef3b23c2be5570"
+    },
+    {
+      "path": "media/fig-8.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-8",
+      "bytes": 38412,
+      "sha256": "d6e4a38353567ef9436c833b457570d181da7b0979cbae2b8469a8650f93bad9"
+    },
+    {
+      "path": "media/fig-9.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-9",
+      "bytes": 36262,
+      "sha256": "9ad480fa384da218cc9fc128ce63b20d651c66fde60fc133d0812f25f8201895"
+    },
+    {
+      "path": "media/fig-10.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-10",
+      "bytes": 47247,
+      "sha256": "bfa89965f6b6fc26844b164a14cfac126474409a4018f8352e96bf2fb3b4cf9f"
+    },
+    {
+      "path": "media/fig-11.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-11",
+      "bytes": 49100,
+      "sha256": "1f04aff7abdd9b856787ba61f532bf4fa48976f570e9c7492ecba4de0311b221"
+    },
+    {
+      "path": "media/fig-12.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-12",
+      "bytes": 256629,
+      "sha256": "a8ed7b75692420f2f21831fea039184d22a7c4a490bc5cac5719bbab5ba5d08a"
+    },
+    {
+      "path": "media/fig-13.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-13",
+      "bytes": 31714,
+      "sha256": "68c6320ab6b0c03ea90f66722196a374cc1033206371f1d40e428024dfd45f66"
+    },
+    {
+      "path": "media/fig-14.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-14",
+      "bytes": 66621,
+      "sha256": "02da2ebf934e131b989004b6af1b4eb1b740b8b88a01aada3b42dd0d6241889d"
+    },
+    {
+      "path": "media/fig-15.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-15",
+      "bytes": 48406,
+      "sha256": "4d65571cc2ae04e71cd9f39c8c88a624f53acda444715a1f0cd1989ed160bda4"
+    },
+    {
+      "path": "media/fig-16.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-16",
+      "bytes": 35251,
+      "sha256": "15e1d5cca3c8451a5732a79e6a65f90bd07032c90f3b26fa3b0abde63f152ce1"
+    },
+    {
+      "path": "media/fig-17.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-17",
+      "bytes": 358851,
+      "sha256": "6fc03946b77d6050b54a49b66f7653ed13e6bbf544806b40e7be84cc8dd5f9b0"
+    },
+    {
+      "path": "media/fig-18.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-18",
+      "bytes": 30100,
+      "sha256": "b0144d23f0f873d1d4fde4d7854eccbe25f80c4e20f77a994ebe8b692359201a"
+    },
+    {
+      "path": "media/fig-19.png",
+      "type": "image/png",
+      "kind": "media",
+      "id": "fig-19",
+      "bytes": 26447,
+      "sha256": "118ccafb11d286d7567c60123ebd41c9c1be3f573f2896dcd939302b5e5b5af8"
+    },
+    {
+      "path": "media/demo.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "demo",
+      "bytes": 4497919,
+      "sha256": "daa4edfead72104c5f2990cfbc572034c1dee0272d70b23ad91cb71260502299"
+    },
+    {
+      "path": "media/field.jpg",
+      "type": "image/jpeg",
+      "kind": "media",
+      "id": "field",
+      "bytes": 1950632,
+      "sha256": "3db7c4999db9aa4ca5fa92993eae0695984975e5de1159297f6bacdb5110cb15"
+    },
+    {
+      "path": "kg/exp-kg.json",
+      "type": "application/json",
+      "kind": "kg",
+      "id": "exp-kg",
+      "kb": true,
+      "bytes": 898099,
+      "sha256": "32273cf3db761d7bfd2239a7a1afbb139c7472ed3f781f4014dcdc0c703454d6"
+    },
+    {
+      "path": "world/mmvib-factory.glb.js",
+      "type": "text/javascript",
+      "kind": "world",
+      "bytes": 1929571,
+      "sha256": "41d3b9a84bb6bedfeba6f1b0f7fc77baeb75760ff993cf36b19ff97ab6fb9b2b"
+    },
+    {
+      "path": "about/assets.jpg",
+      "type": "image/jpeg",
+      "kind": "about",
+      "bytes": 255701,
+      "sha256": "a51c4183387e14b4b30743bf27ce09d141f5416df282c4171cdf4dd71a7e139f"
+    }
+  ]
+}
