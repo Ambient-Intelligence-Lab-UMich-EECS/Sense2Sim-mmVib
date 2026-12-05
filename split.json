@@ -1,13 +1,13 @@
 {
   "from": {
-    "file": "/tmp/sw-site-mfx6dY/page/index.html",
-    "bytes": 15378204,
-    "sha256": "b26d8c425b1d431ff1d606c8af99ae9e37d6517adc7e0c8a65a881b6e5d08135"
+    "file": "/tmp/sw-site-oGBrZd/page/index.html",
+    "bytes": 15378255,
+    "sha256": "6adb3bc9c9491cff22e79cfd0237fdbba90c41a68edf395d99d9dfd7a3b94e80"
   },
   "page": {
     "path": "index.html",
-    "bytes": 1565019,
-    "sha256": "14f5e63afdadc004200561a6c8cb58c9b58071a212797e76d51c3a9d52ce671b"
+    "bytes": 1565070,
+    "sha256": "bc5c4a230b4c93dbf755d152ac40c777ef4145417fe30c731e40ca6e68893cad"
   },
   "library": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/assets/library",
   "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/bench/mmVib/kit/kb/kb.json",
