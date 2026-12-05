@@ -1,16 +1,16 @@
 {
   "from": {
-    "file": "/tmp/sw-site-Tepx9N/page/index.html",
-    "bytes": 16515879,
-    "sha256": "da8164c520035ba451f9ab6ca267e7d0d91b90566aa3dec48c942cb52ebf21f2"
+    "file": "/tmp/sw-site-5TckN2/page/index.html",
+    "bytes": 16515894,
+    "sha256": "231a4be2eaf709a038ba5691acefd77264001213730d5974688e9f99759615fd"
   },
   "page": {
     "path": "index.html",
-    "bytes": 1569008,
-    "sha256": "20850fa27b566520a8dba604b973b471e5443a6ccefe09b7bd6b98f48d23e269"
+    "bytes": 1569023,
+    "sha256": "6133a0cfc428e491359f0db75c7b2a61ef001f653ddce4d301e1ff0c50032470"
   },
-  "library": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/assets/library",
-  "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/bench/mmVib/kit/kb/kb.json",
+  "library": "/nfs/turbo/coe-kesuniot1/senseweaver/library/current",
+  "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/staging/2026-11-18-a61/kit85/kb/kb.json",
   "files": [
     {
       "path": "library/S3D-ti_xwr1843boost.txt",
