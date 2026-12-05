@@ -1,13 +1,13 @@
 {
   "from": {
-    "file": "/tmp/sw-site-oGBrZd/page/index.html",
-    "bytes": 15378255,
-    "sha256": "6adb3bc9c9491cff22e79cfd0237fdbba90c41a68edf395d99d9dfd7a3b94e80"
+    "file": "/tmp/sw-site-Tepx9N/page/index.html",
+    "bytes": 16515879,
+    "sha256": "da8164c520035ba451f9ab6ca267e7d0d91b90566aa3dec48c942cb52ebf21f2"
   },
   "page": {
     "path": "index.html",
-    "bytes": 1565070,
-    "sha256": "bc5c4a230b4c93dbf755d152ac40c777ef4145417fe30c731e40ca6e68893cad"
+    "bytes": 1569008,
+    "sha256": "20850fa27b566520a8dba604b973b471e5443a6ccefe09b7bd6b98f48d23e269"
   },
   "library": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/assets/library",
   "kb": "/nfs/turbo/coe-kesuniot1/senseweaver/sense2sim-a92/bench/mmVib/kit/kb/kb.json",
@@ -154,6 +154,32 @@
       "library": "model.glb",
       "bytes": 57720,
       "sha256": "40539773b0b1c7ecc826d8e3e4d1586d3b9d986c23bf5d4fa23b9425fb712347"
+    },
+    {
+      "path": "library/PH-old_military_compressor.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "PH-old_military_compressor",
+      "glb": {
+        "bytes": 628888,
+        "sha256": "81a9ab4e319edb36e598a1fbbc8741761faf7baf81fe30d9b372f40565018fb7"
+      },
+      "library": "lod1.glb",
+      "bytes": 838520,
+      "sha256": "ec205db731a5b1463dc205c104ed6642f47cd9e5f708c71ed6820e33a086fbb7"
+    },
+    {
+      "path": "library/OBJ-cnc_mill.txt",
+      "type": "text/plain",
+      "kind": "library",
+      "id": "OBJ-cnc_mill",
+      "glb": {
+        "bytes": 221420,
+        "sha256": "d60cce3000b460d03f915343c51a9a0e5729e44195d962b5c7abe41d245957a5"
+      },
+      "library": "lod1.glb",
+      "bytes": 295228,
+      "sha256": "0d121843c017c2472ceb96f7908135c784f5bd9fce2c47d9537606abcab1451c"
     },
     {
       "path": "media/fig-1.png",
@@ -336,8 +362,8 @@
       "path": "world/mmvib-factory.glb.js",
       "type": "text/javascript",
       "kind": "world",
-      "bytes": 1929571,
-      "sha256": "41d3b9a84bb6bedfeba6f1b0f7fc77baeb75760ff993cf36b19ff97ab6fb9b2b"
+      "bytes": 2269619,
+      "sha256": "3cabecf36e34a1a45d523aca386ab86a1f1b6636cf620c705af2042eef02a2c0"
     },
     {
       "path": "about/assets.jpg",

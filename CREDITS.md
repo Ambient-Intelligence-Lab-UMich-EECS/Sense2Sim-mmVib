@@ -2,6 +2,7 @@
 
 3-D models used on this site under a Creative Commons Attribution licence, each with its maker, its source and how it was changed.
 
+- "Corded Milling Machine FREE" by LadyLionStudios (Sketchfab), https://sketchfab.com/3d-models/f5236fcf79ac40869f6f4bccb9155ef5, CC BY 4.0, obtained from Objaverse (allenai/objaverse). Changes: scaled to a typical real size (2.5 m largest side), recentred, compressed, textures resized. Further changes: the backdrop sphere removed. Changes 2026-11-12: meshes merged by material; simplified with meshoptimizer (simplifyWithAttributes: normals, UV and colours weigh in; error 0.0005 of each part's size; borders locked). Colours changed to the SenseWeaver studio palette. (in `library/OBJ-cnc_mill.txt`)
 - "Studio Monitors" by kylermichaelson (Sketchfab), https://sketchfab.com/3d-models/12b3ce23f32a4aa99cd5ba07330bf086, CC BY 4.0, obtained from Objaverse (allenai/objaverse). Changes: scaled to a typical real size (0.29 m largest side), recentred, compressed, textures resized. Colours changed to the SenseWeaver studio palette. (in `library/OBJ-studio_monitors.txt`)
 - "Smartphone" by Naudaff3D (Sketchfab), https://sketchfab.com/3d-models/smartphone-793ce4333ddb4cb8ab30c6b1da96df81, CC BY 4.0. Modified for the SenseWeaver library: scaled to real size, recentred, compressed, textures resized. Colours changed to the SenseWeaver studio palette. (in `library/P02.txt`)
 - "Laptop" by Aullwen (Sketchfab), https://sketchfab.com/3d-models/laptop-7d870e900889481395b4a575b9fa8c3e, CC BY 4.0. Modified for the SenseWeaver library: scaled to real size, recentred, compressed, textures resized. Colours changed to the SenseWeaver studio palette. (in `library/X78.txt`)
@@ -13,3 +14,4 @@ Also used, with no credit required (public domain, CC0):
 - "School Chair 01" by Ethan Place (Poly Haven), https://polyhaven.com/a/SchoolChair_01, CC0 1.0. (in `library/PH-SchoolChair_01.txt`)
 - "Side Table Tall 01" by James Ray Cock (Poly Haven), https://polyhaven.com/a/side_table_tall_01, CC0 1.0. (in `library/PH-side_table_tall_01.txt`)
 - "Neutral adult (MPFB2)", made with MPFB2 from the MakeHuman community's CC0 data (https://static.makehumancommunity.org/mpfb.html), CC0 1.0. (in `library/HUM-adult.txt`)
+- "Old Military Compressor" by Brian Speight (Poly Haven), https://polyhaven.com/a/old_military_compressor, CC0 1.0. (in `library/PH-old_military_compressor.txt`)
